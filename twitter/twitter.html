@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Simple Twitter</title>
+</head>
+<body>
+    <header>
+        <h1>Microblogging Twitter</h1>
+        <nav id="nav-menu" style="display: none;">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Explore</a></li>
+                <li><a href="#">Notifications</a></li>
+                <li><a href="#">Messages</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="login-form" style="display: block;">
+            <h2>Login</h2>
+            <input type="text" id="username" placeholder="Username">
+            <input type="password" id="password" placeholder="Password">
+            <button id="login-button">Login</button>
+            <p id="login-error" style="color: red;"></p>
+        </section>
+
+        <section id="tweet-form" style="display: none;">
+            <h2>What's happening?</h2>
+            <textarea placeholder="Write your tweet..."></textarea>
+            <button id="tweet-button">Tweet</button>
+        </section>
+        
+        <section id="tweets" style="display: none;">
+            <h2>Tweets</h2>
+            <ul id="tweets-list"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Simple Twitter Clone</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
